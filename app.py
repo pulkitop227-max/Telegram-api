@@ -9,7 +9,7 @@ TIMEOUT = 15
 
 # 🔥 AAPKI BRANDING
 BRANDING = {
-    "👑 owner": "LAKSHIT X",
+    "👑 owner": "pulkitinfobot",
     "👨‍💻 developer": "@pulkitinfobot",
     "📢 channel": "@pulkit_osint",
     "🔌 api_hub": "@official_pulkit",
